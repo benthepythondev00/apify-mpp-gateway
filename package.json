@@ -1,0 +1,40 @@
+{
+  "name": "apify-mpp-gateway",
+  "version": "1.0.0",
+  "description": "Machine Payments Protocol (MPP) HTTP 402 and MCP JSON-RPC -32042 payment gateway for Apify Actors supporting Stripe Shared Payment Tokens (SPT) and Tempo USDC rails.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "apify-mpp-gateway": "./src/http_server.mjs",
+    "apify-mpp-mcp": "./src/mcp_server.mjs"
+  },
+  "scripts": {
+    "start": "node src/http_server.mjs",
+    "start:mcp": "node src/mcp_server.mjs",
+    "test": "node --test tests/test_mpp_http.mjs tests/test_mcp_402.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mpp",
+    "machine-payments-protocol",
+    "http-402",
+    "stripe",
+    "usdc",
+    "tempo",
+    "mcp",
+    "apify",
+    "ai-agents",
+    "payment-required"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/apify-mpp-gateway.git"
+  },
+  "homepage": "https://apify.com/benthepythondev",
+  "optionalDependencies": {
+    "mppx": "^0.24.1",
+    "stripe": "^18.0.0"
+  }
+}

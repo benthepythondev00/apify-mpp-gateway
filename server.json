@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/apify-mpp-gateway",
+  "description": "Machine Payments Protocol (MPP) HTTP 402 and MCP JSON-RPC -32042 payment gateway for benthepythondev Apify Actors with Stripe SPT and Tempo USDC rails.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/apify-mpp-gateway",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "apify-mpp-gateway",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

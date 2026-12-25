@@ -1,0 +1,20 @@
+# Apify MPP Gateway
+
+> Open-source Machine Payments Protocol (MPP) HTTP 402 and MCP JSON-RPC -32042 payment gateway for 10 verified benthepythondev Apify Actors, supporting Tempo USDC micropayments and Stripe Shared Payment Tokens (SPT).
+
+Note: llms.txt is a curated machine-readable repository map; Google Search does not use it as a ranking signal.
+
+## Core Files
+- [README.md](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/README.md): Protocol overview, live Apify catalog verified 2026-12-25, quickstart, and architecture.
+- [catalog.json](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/catalog.json): 10 public benthepythondev Apify Actors with live PAY_PER_EVENT rates and MPP Tempo USDC / Stripe SPT prices.
+- [src/mpp.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/src/mpp.mjs): IETF Payment HTTP Authentication Scheme (draft-httpauth-payment) challenge, HMAC-SHA256 binding, replay guard, and MCP -32042 helpers.
+- [src/http_server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/src/http_server.mjs): HTTP 402 gateway serving /openapi.json, /v1/actors, /llms.txt, and POST /v1/actors/{slug}/run.
+- [src/mcp_server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/src/mcp_server.mjs): Stdio MCP JSON-RPC 2.0 server implementing draft-payment-transport-mcp (-32042, _meta["org.paymentauth/credential"], _meta["org.paymentauth/receipt"]).
+- [src/openapi.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/src/openapi.mjs): OpenAPI 3.1 generator with x-payment-info offers for MPPScan and mpp.dev discovery.
+- [python/apify_mpp_gateway.py](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/python/apify_mpp_gateway.py): Zero-dependency Python challenge builder and WWW-Authenticate: Payment parser.
+- [examples/mppx-server.mjs](https://raw.githubusercontent.com/benthepythondev00/apify-mpp-gateway/main/examples/mppx-server.mjs): Official mppx/server example wiring Stripe SPT and Tempo USDC in front of Apify.
+
+## Live Publisher Surfaces
+- [Apify Store Publisher Profile](https://apify.com/benthepythondev): All 10 underlying PAY_PER_EVENT Apify Actors.
+- [Apify Hosted MCP Server](https://mcp.apify.com/): Direct Apify-hosted MCP endpoint.
+- [Listingrail Unified Real Estate API](https://listingrail.com/): Multi-portal real estate API and data feeds.

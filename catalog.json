@@ -1,0 +1,200 @@
+{
+  "verifiedAt": "2026-12-25",
+  "publisher": "benthepythondev",
+  "publisherUrl": "https://apify.com/benthepythondev",
+  "hostedMcpUrl": "https://mcp.apify.com/",
+  "relatedPlatformUrl": "https://listingrail.com/",
+  "actors": [
+    {
+      "slug": "google-maps-business-scraper",
+      "actorId": "uU8ybh0dgvI68Q3o2",
+      "fullName": "benthepythondev/google-maps-business-scraper",
+      "title": "Google Maps Scraper - Business Leads by City: Phone & Website",
+      "storeUrl": "https://apify.com/benthepythondev/google-maps-business-scraper",
+      "category": "Local Leads",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.005,
+      "apifyItemUsd": 0.004,
+      "mppUsdcAmount": "0.100000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 20,
+      "stripeBatchItemsIncluded": 100,
+      "sampleInput": {
+        "searchQuery": "coffee shops in Austin, TX",
+        "maxResults": 20
+      }
+    },
+    {
+      "slug": "zillow-scraper",
+      "actorId": "SSFnU95bEOUwyqliq",
+      "fullName": "benthepythondev/zillow-scraper",
+      "title": "Zillow Search Scraper - Homes For Sale & Sold by City or ZIP",
+      "storeUrl": "https://apify.com/benthepythondev/zillow-scraper",
+      "category": "Real Estate",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.002,
+      "mppUsdcAmount": "0.050000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 20,
+      "stripeBatchItemsIncluded": 200,
+      "sampleInput": {
+        "location": "Austin, TX",
+        "listingType": "for_sale",
+        "maxItems": 20
+      }
+    },
+    {
+      "slug": "reddit-scraper",
+      "actorId": "lqOcm2Bgsg4LGNATd",
+      "fullName": "benthepythondev/reddit-scraper",
+      "title": "Reddit Scraper: Posts & Full Comment Threads, Excel Rows, MCP",
+      "storeUrl": "https://apify.com/benthepythondev/reddit-scraper",
+      "category": "Social Media",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.005,
+      "apifyItemUsd": 0.003,
+      "mppUsdcAmount": "0.080000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 20,
+      "stripeBatchItemsIncluded": 150,
+      "sampleInput": {
+        "subreddits": ["saas"],
+        "sort": "hot",
+        "maxItems": 20
+      }
+    },
+    {
+      "slug": "tiktok-profile-videos-scraper",
+      "actorId": "XjdTdhNmPhRDWfT8W",
+      "fullName": "benthepythondev/tiktok-profile-videos-scraper",
+      "title": "TikTok Profile & User Videos Scraper - All Videos, No Login",
+      "storeUrl": "https://apify.com/benthepythondev/tiktok-profile-videos-scraper",
+      "category": "Social Media",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.0015,
+      "mppUsdcAmount": "0.050000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 25,
+      "stripeBatchItemsIncluded": 250,
+      "sampleInput": {
+        "usernames": ["apify"],
+        "maxVideos": 25
+      }
+    },
+    {
+      "slug": "amazon-bestsellers-scraper",
+      "actorId": "ctlIcVonNrSQZPr7M",
+      "fullName": "benthepythondev/amazon-bestsellers-scraper",
+      "title": "Amazon Bestsellers Scraper: Full Top 100 + ASINs, No Login",
+      "storeUrl": "https://apify.com/benthepythondev/amazon-bestsellers-scraper",
+      "category": "E-Commerce",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.001,
+      "mppUsdcAmount": "0.050000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 40,
+      "stripeBatchItemsIncluded": 400,
+      "sampleInput": {
+        "categoryUrl": "https://www.amazon.com/Best-Sellers-Electronics/zgbs/electronics",
+        "maxItems": 40
+      }
+    },
+    {
+      "slug": "threads-user-posts-scraper",
+      "actorId": "aLo8joHi4nYFptyfN",
+      "fullName": "benthepythondev/threads-user-posts-scraper",
+      "title": "Threads Scraper: User Posts, Replies & Profile, No Login",
+      "storeUrl": "https://apify.com/benthepythondev/threads-user-posts-scraper",
+      "category": "Social Media",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.003,
+      "mppUsdcAmount": "0.080000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 20,
+      "stripeBatchItemsIncluded": 150,
+      "sampleInput": {
+        "username": "zuck",
+        "maxPosts": 20
+      }
+    },
+    {
+      "slug": "craigslist-real-estate-scraper",
+      "actorId": "Z5xc8Ctkm9ikROefR",
+      "fullName": "benthepythondev/craigslist-real-estate-scraper",
+      "title": "Craigslist Real Estate Scraper - FSBO Listings & Rentals",
+      "storeUrl": "https://apify.com/benthepythondev/craigslist-real-estate-scraper",
+      "category": "Real Estate",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.01,
+      "mppUsdcAmount": "0.150000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 12,
+      "stripeBatchItemsIncluded": 45,
+      "sampleInput": {
+        "city": "austin",
+        "category": "apa",
+        "maxItems": 12
+      }
+    },
+    {
+      "slug": "instagram-posts-scraper",
+      "actorId": "RnjBkfhUrNrDD8Ig5",
+      "fullName": "benthepythondev/instagram-posts-scraper",
+      "title": "Instagram Posts Scraper - Captions, Likes, Media, No Login",
+      "storeUrl": "https://apify.com/benthepythondev/instagram-posts-scraper",
+      "category": "Social Media",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.0015,
+      "mppUsdcAmount": "0.050000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 25,
+      "stripeBatchItemsIncluded": 250,
+      "sampleInput": {
+        "usernames": ["instagram"],
+        "maxPosts": 25
+      }
+    },
+    {
+      "slug": "youtube-video-metadata-scraper",
+      "actorId": "EVXLtydsIN0Z2RDFr",
+      "fullName": "benthepythondev/youtube-video-metadata-scraper",
+      "title": "YouTube Video Metadata Scraper - Views, Likes, No API Key",
+      "storeUrl": "https://apify.com/benthepythondev/youtube-video-metadata-scraper",
+      "category": "Video",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.0015,
+      "mppUsdcAmount": "0.050000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 25,
+      "stripeBatchItemsIncluded": 250,
+      "sampleInput": {
+        "videoUrls": ["https://www.youtube.com/watch?v=dQw4w9WgXcQ"]
+      }
+    },
+    {
+      "slug": "github-repository-intelligence",
+      "actorId": "VoHq0w6n9VgnANxZF",
+      "fullName": "benthepythondev/github-repository-intelligence",
+      "title": "GitHub Repository Intelligence - GitHub Repository Scraper",
+      "storeUrl": "https://apify.com/benthepythondev/github-repository-intelligence",
+      "category": "Developer Tools",
+      "apifyPricingModel": "PAY_PER_EVENT",
+      "apifyStartUsd": 0.00005,
+      "apifyItemUsd": 0.02,
+      "mppUsdcAmount": "0.200000",
+      "mppStripeAmount": "0.50",
+      "defaultItemsIncluded": 8,
+      "stripeBatchItemsIncluded": 22,
+      "sampleInput": {
+        "repositories": ["wevm/mppx"]
+      }
+    }
+  ]
+}
